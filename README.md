@@ -14,17 +14,17 @@
 
 <picture>
   <source
-    srcset="https://github-stats.honahec.cc/api?username=Honahec&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dark&locale=en&hide_border=false&line_height=24"
+    srcset="https://raw.githubusercontent.com/Honahec/Honahec/stats-output/stats-dark.svg"
     media="(prefers-color-scheme: dark)"
   />
-  <img src="https://github-stats.honahec.cc/api?username=Honahec&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=buefy&locale=en&hide_border=false&line_height=24" />
+  <img alt="Honahec's GitHub Stats" src="https://raw.githubusercontent.com/Honahec/Honahec/stats-output/stats.svg" />
 </picture>
 <picture>
   <source
-    srcset="https://github-stats.honahec.cc/api/top-langs?username=Honahec&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=8&theme=dark&hide_border=false&line_height=24"
+    srcset="https://raw.githubusercontent.com/Honahec/Honahec/stats-output/top-langs-dark.svg"
     media="(prefers-color-scheme: dark)"
   />
-  <img src="https://github-stats.honahec.cc/api/top-langs?username=Honahec&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=8&theme=buefy&hide_border=false&line_height=24" />
+  <img alt="Top Languages" src="https://raw.githubusercontent.com/Honahec/Honahec/stats-output/top-langs.svg" />
 </picture>
 
 ###
